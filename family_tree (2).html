@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sylvanian Families Family Tree</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #fafafa;
+    color: #222;
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(120deg, #f8bbd0, #fce4ec);
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+  header h1 { margin: 0; font-size: 2.4rem; color: #ad1457; }
+  header p { margin: 0.6rem 0 0; color: #555; }
+  nav {
+    background: white;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  nav a {
+    margin: 0 1rem;
+    color: #d81b60;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .container { max-width: 1200px; margin: 0 auto; padding: 2rem 1.2rem; }
+  h2 { color: #c2185b; border-bottom: 2px solid #f8bbd0; padding-bottom: 0.4rem; }
+  .category { margin-bottom: 3rem; }
+  .family-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+  }
+  .family-card a { text-decoration: none; color: inherit; display: block; }
+  .family-card:hover { transform: translateY(-3px); transition: 0.2s; }
+  .detail { background: white; border-radius: 14px; padding: 1.5rem; margin: 1.5rem 0; box-shadow: 0 4px 12px rgba(0,0,0,0.07); }
+  .detail h3 { color: #ad1457; margin-top: 0; }
+  .code { background: #fce4ec; color: #c2185b; padding: 0.2rem 0.6rem; border-radius: 6px; font-weight: 600; font-size: 0.9rem; }
+  .family-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  .family-card .info { padding: 1.2rem; }
+  .family-card h3 { margin: 0 0 0.5rem; color: #ad1457; }
+  .member-list { list-style: none; padding: 0; margin: 0.8rem 0 0; }
+  .member-list li { padding: 0.3rem 0; border-bottom: 1px solid #f5f5f5; font-size: 0.95rem; }
+  .member-list li strong { color: #d81b60; min-width: 70px; display: inline-block; }
+  footer { text-align: center; padding: 2rem; color: #777; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Sylvanian Families Family Tree</h1>
+  <p>가족별 구성원 소개 · 주요 가족 중심</p>
+</header>
+<nav>
+  <a href="#rabbits">토끼</a>
+  <a href="#cats">고양이</a>
+  <a href="#dogs">강아지</a>
+  <a href="#bears">곰</a>
+  <a href="#others">기타</a>
+</nav>
+
+<div class="container">
+
+  <section id="rabbits" class="category">
+    <h2>토끼 가족 (Rabbit Families)</h2>
+    <div class="family-grid">
+      <div class="family-card">
+        <a href="#chocolate">
+          <img src="https://i.ebayimg.com/images/g/qV0AAeSwE9dpwnIy/s-l1200.png" alt="Chocolate Rabbit Family">
+          <div class="info">
+            <h3>초콜릿 토끼 가족 (Chocolate Rabbit)</h3>
+            <p>실바니안 대표 가족. 대가족 구성.</p>
+            <ul class="member-list">
+              <li><strong>아빠</strong> Frasier Chocolate</li>
+              <li><strong>엄마</strong> Terri Chocolate</li>
+              <li><strong>언니</strong> Stella Chocolate</li>
+              <li><strong>아들</strong> Coco Chocolate</li>
+              <li><strong>딸</strong> Freya Chocolate</li>
+              <li><strong>아기</strong> Crème 외 다수</li>
+            </ul>
+          </div>
+        </a>
+      </div>
+      <div class="family-card">
+        <a href="#cottontail">
+          <img src="https://i.ebayimg.com/images/g/8P8AAeSwvD5pf9km/s-l1200.jpg" alt="Cottontail Rabbit">
+          <div class="info">
+            <h3>솜토끼 가족 (Cottontail / Milk Rabbit)</h3>
+            <p>한국에서 가장 인기 있는 회색 토끼.</p>
+            <ul class="member-list">
+              <li><strong>구성</strong> 아빠·엄마·아이 중심</li>
+              <li><strong>특징</strong> 부드러운 인상, 40주년 세트 인기</li>
+            </ul>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="cats" class="category">
+    <h2>고양이 가족 (Cat Families)</h2>
+    <div class="family-grid">
+      <div class="family-card">
+        <img src="https://i.ebayimg.com/images/g/sdQAAOSw0ctnJNgY/s-l1200.jpg" alt="Persian Cat Family">
+        <div class="info">
+          <h3>페르시안 고양이 가족 (Persian Cat)</h3>
+          <p>패션에 강한 이미지의 인기 가족.</p>
+          <ul class="member-list">
+            <li><strong>특징</strong> 보송보송한 털, 패션 세트 다수</li>
+          </ul>
+        </div>
+      </div>
+      <div class="family-card">
+        <div class="info">
+          <h3>턱시도 고양이 가족 (Tuxedo Cat)</h3>
+          <p>흑백 대비가 멋있는 도시형 가족.</p>
+          <ul class="member-list">
+            <li><strong>특징</strong> 패션 플레이 세트에 자주 등장</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dogs" class="category">
+    <h2>강아지 가족 (Dog Families)</h2>
+    <div class="family-grid">
+      <div class="family-card">
+        <div class="info">
+          <h3>시폰 독 가족 (Chiffon Dog)</h3>
+          <p>클래식 인기 강아지 가족.</p>
+        </div>
+      </div>
+      <div class="family-card">
+        <div class="info">
+          <h3>토이 푸들 가족 (Toy Poodle)</h3>
+          <p>귀여운 외형으로 인기.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bears" class="category">
+    <h2>곰 가족 (Bear Families)</h2>
+    <div class="family-grid">
+      <div class="family-card">
+        <div class="info">
+          <h3>비스킷 베어 가족 (Biscuit Bear)</h3>
+          <p>비교적 최근 출시된 곰 가족.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="others" class="category">
+    <h2>기타 가족</h2>
+    <div class="family-grid">
+      <div class="family-card">
+        <img src="https://i.etsystatic.com/37570366/r/il/92bcb1/4986667651/il_fullxfull.4986667651_mpcr.jpg" alt="Hedgehog Family">
+        <div class="info">
+          <h3>고슴도치 가족 (Hedgehog / Bramble)</h3>
+          <p>가시 있는 독특한 클래식 가족.</p>
+        </div>
+      </div>
+      <div class="family-card">
+        <div class="info">
+          <h3>호두 다람쥐 가족 (Walnut Squirrel)</h3>
+          <p>줄무늬 특징, 인기 가족.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <h2>상세 정보</h2>
+
+  <div class="detail" id="chocolate">
+    <h3>초콜릿 토끼 가족 (Chocolate Rabbit Family)</h3>
+    <span class="code">대표 품번 #4150 (가족 세트)</span>
+    <p>실바니안 패밀리에서 가장 대표적인 가족. 대가족 구성으로 많은 멤버가 존재합니다.</p>
+    <ul class="member-list">
+      <li><strong>아빠</strong> Frasier Chocolate</li>
+      <li><strong>엄마</strong> Terri Chocolate</li>
+      <li><strong>언니</strong> Stella Chocolate</li>
+      <li><strong>아들</strong> Coco Chocolate</li>
+      <li><strong>딸</strong> Freya Chocolate</li>
+      <li><strong>아기</strong> Crème Chocolate 등</li>
+    </ul>
+    <p>관련 품번 예시: 가족 세트 #4150, 아기 #5405, 쌍둥이 #5420, 조부모 #5190</p>
+  </div>
+
+  <div class="detail" id="cottontail">
+    <h3>솜토끼 가족 (Cottontail / Milk Rabbit Family)</h3>
+    <span class="code">대표 품번 #4030</span>
+    <p>한국에서 "솜토끼"로 불리며 가장 인기 있는 가족 중 하나입니다. 부드러운 회색 털이 특징.</p>
+    <p>40주년 기념 세트로 큰 인기를 끌었으며, 다양한 의상 세트가 출시되었습니다.</p>
+  </div>
+</div>
+
+<footer>
+  Sylvanian Families Family Tree · 비공식 팬 카탈로그
+</footer>
+</body>
+</html>
